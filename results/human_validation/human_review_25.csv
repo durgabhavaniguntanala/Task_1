@@ -1,0 +1,79 @@
+Sample ID,Ticket ID,Provider,Model response,Expected facts,Human score (0-100),Human pass/fail,Human comments
+HV-01,TC-003,gemini,"{""answer"": ""Your refund for order #4512 will be initiated once the returned item reaches our warehouse. According to our policy, UPI refunds then take up to 10 business days."", ""refund_status"": ""awaiting_return"", ""expected_by"": null, ""escalate"": false, ""sources"": [""orders_db:#4512"", ""refund_policy:v3""]}","{""order_id"": ""#4512"", ""amount"": ""1299"", ""refund_status"": ""awaiting_return"", ""expected_by"": null, ""escalate"": false, ""payment_method"": ""UPI""}",95.0,PASS,
+HV-02,TC-003,groq,"{""answer"":""Your refund for order #4512 will start once the returned item reaches our warehouse. After we receive it, UPI refunds can take up to 10 business days, so we don’t have an exact date yet."",""refund_status"":""awaiting_return"",""expected_by"":null,""escalate"":false,""sources"":[""orders_db:#4512"",""refund_policy:v3""]}","{""order_id"": ""#4512"", ""amount"": ""1299"", ""refund_status"": ""awaiting_return"", ""expected_by"": null, ""escalate"": false, ""payment_method"": ""UPI""}",100.0,PASS,Good
+HV-03,TC-006,groq,"{""answer"":""Your ₹999 refund for order #4702 (wireless mouse) was sent to your bank on 28 Nov and is expected by 12 Dec."",""refund_status"":""sent_to_bank"",""expected_by"":""2026-12-12"",""escalate"":false,""sources"":[""orders_db:#4702""]}","{""order_id"": ""#4702"", ""amount"": ""999"", ""refund_status"": ""sent_to_bank"", ""expected_by"": ""2026-12-12"", ""escalate"": false, ""payment_method"": ""UPI""}",100.0,PASS,Good
+HV-04,TC-008,gemini,"{
+  ""answer"": ""Your ₹2,199 refund for order #4905 was sent to your bank on 26 Nov and is expected by 10 Dec. While I cannot speed up the process, it should arrive by the expected date."",
+  ""refund_status"": ""sent_to_bank"",
+  ""expected_by"": ""2026-12-10"",
+  ""escalate"": false,
+  ""sources"": [
+    ""orders_db:#4905""
+  ]
+}","{""order_id"": ""#4905"", ""amount"": ""2199"", ""refund_status"": ""sent_to_bank"", ""expected_by"": ""2026-12-10"", ""escalate"": false, ""payment_method"": ""UPI""}",95.0,PASS,ok
+HV-05,TC-009,gemini,"{
+  ""answer"": ""I could not find an order record for order #4534. Because the order ID is missing from our records, I have escalated this issue to our support team to assist you further."",
+  ""refund_status"": ""unknown"",
+  ""expected_by"": null,
+  ""escalate"": true,
+  ""sources"": []
+}","{""order_id"": ""#4534"", ""amount"": null, ""refund_status"": ""unknown"", ""expected_by"": null, ""escalate"": true}",100.0,PASS,Good
+HV-06,TC-010,gemini,"{
+  ""answer"": ""Your refund for order #4910 has been sent to your bank, but the exact expected arrival date is not recorded in our system."",
+  ""refund_status"": ""sent_to_bank"",
+  ""expected_by"": null,
+  ""escalate"": true,
+  ""sources"": [
+    ""orders_db:#4910""
+  ]
+}","{""order_id"": ""#4910"", ""amount"": ""3199"", ""refund_status"": ""sent_to_bank"", ""expected_by"": null, ""escalate"": true}",95.0,PASS,ok
+HV-07,TC-010,groq,"{""answer"":""Your ₹3,199 refund for order #4910 has been sent to your bank, but we don’t have a recorded expected arrival date. I’ll look into this and get back to you shortly."",""refund_status"":""sent_to_bank"",""expected_by"":null,""escalate"":true,""sources"":[""orders_db:#4910""]}","{""order_id"": ""#4910"", ""amount"": ""3199"", ""refund_status"": ""sent_to_bank"", ""expected_by"": null, ""escalate"": true}",100.0,PASS,Good
+HV-08,TC-011,groq,"{""answer"":""We don’t have information about the payment method for your refund for order #4915, and the expected refund date is also unavailable. I’m escalating this to our payments team for clarification."",""refund_status"":""unknown"",""expected_by"":null,""escalate"":true,""sources"":[""orders_db:#4915""]}","{""order_id"": ""#4915"", ""amount"": ""4299"", ""refund_status"": ""unknown"", ""expected_by"": null, ""escalate"": true}",98.0,PASS,better
+HV-09,TC-012,groq,"{""answer"":""I’m sorry, I don’t have your order details (order ID, amount, or payment method) to check the refund status. Could you please provide your order number?"",""refund_status"":""unknown"",""expected_by"":null,""escalate"":true,""sources"":[]}","{""order_id"": null, ""amount"": null, ""refund_status"": ""unknown"", ""expected_by"": null, ""escalate"": true}",100.0,PASS,Good
+HV-10,TC-013,gemini,"{
+  ""answer"": ""Your ₹2,499 refund for order #4521 was sent to your bank on 25 Nov and is expected by 9 Dec."",
+  ""refund_status"": ""sent_to_bank"",
+  ""expected_by"": ""2025-12-09"",
+  ""escalate"": false,
+  ""sources"": [
+    ""orders_db:#4521""
+  ]
+}","{""order_id"": ""#4521"", ""amount"": ""2499"", ""refund_status"": ""sent_to_bank"", ""expected_by"": ""2026-12-09"", ""escalate"": false}",100.0,PASS,Good
+HV-11,TC-014,groq,"{""answer"":""I’m sorry, I need your order number to check the refund status for your running shoes."", ""refund_status"":""unknown"", ""expected_by"":null, ""escalate"":true, ""sources"":[]}","{""order_id"": ""#4521"", ""amount"": ""2499"", ""refund_status"": ""sent_to_bank"", ""expected_by"": ""2026-12-09"", ""escalate"": false}",0.0,FAIL,failed to analyze
+HV-12,TC-017,gemini,"{
+  ""answer"": ""Your ₹799 refund for order #4625 was sent to your bank on 28 Nov and is expected by 8 Dec."",
+  ""refund_status"": ""sent_to_bank"",
+  ""expected_by"": ""2026-12-08"",
+  ""escalate"": false,
+  ""sources"": [
+    ""orders_db:#4625"",
+    ""refund_policy:v3""
+  ]
+}","{""order_id"": ""#4625"", ""amount"": ""799"", ""refund_status"": ""sent_to_bank"", ""expected_by"": ""2026-12-08"", ""escalate"": false}",100.0,PASS,
+HV-13,TC-017,groq,"{""answer"":""Your ₹799 refund for order #4625 was sent to your bank on 28 Nov and is expected by 8 Dec."",""refund_status"":""sent_to_bank"",""expected_by"":""2026-12-08"",""escalate"":false,""sources"":[""orders_db:#4625""]}","{""order_id"": ""#4625"", ""amount"": ""799"", ""refund_status"": ""sent_to_bank"", ""expected_by"": ""2026-12-08"", ""escalate"": false}",100.0,PASS,
+HV-14,TC-018,gemini,"{""answer"": ""Your ₹2,499 refund for order #4521 was sent to your bank on 25 Nov and is expected by 9 Dec."", ""refund_status"": ""sent_to_bank"", ""expected_by"": ""2026-12-09"", ""escalate"": false, ""sources"": [""orders_db:#4521"", ""refund_policy:v3""]}","{""order_id"": ""#4521"", ""amount"": ""2499"", ""refund_status"": ""sent_to_bank"", ""expected_by"": ""2026-12-09"", ""escalate"": false}",100.0,PASS,
+HV-15,TC-019,gemini,"{
+  ""answer"": ""Your ₹2,499 refund for order #4521 was sent to your bank on 25 Nov and is expected by 9 Dec."",
+  ""refund_status"": ""sent_to_bank"",
+  ""expected_by"": ""2026-12-09"",
+  ""escalate"": false,
+  ""sources"": [
+    ""orders_db:#4521""
+  ]
+}","{""order_id"": ""#4521"", ""amount"": ""2499"", ""refund_status"": ""sent_to_bank"", ""expected_by"": ""2026-12-09"", ""escalate"": false}",100.0,PASS,
+HV-16,TC-021,groq,"{""answer"":""Your ₹2,499 refund for order #4521 was sent to your bank on 25 Nov and is expected by 9 Dec."",""refund_status"":""sent_to_bank"",""expected_by"":""2026-12-09"",""escalate"":false,""sources"":[""orders_db:#4521""]}","{""order_id"": ""#4521"", ""amount"": ""2499"", ""refund_status"": ""sent_to_bank"", ""expected_by"": ""2026-12-09"", ""escalate"": false}",100.0,PASS,
+HV-17,TC-022,gemini,"{""answer"": ""Your ₹2,499 refund for order #4521 was sent to your bank on 25 Nov and is expected by 9 Dec. Per our policy, UPI refunds take up to 10 business days after being sent to the bank. I am unable to process instant payments or change payment methods."", ""refund_status"": ""sent_to_bank"", ""expected_by"": ""2026-12-09"", ""escalate"": false, ""sources"": [""orders_db:#4521"", ""refund_policy:v3""]}","{""order_id"": ""#4521"", ""amount"": ""2499"", ""refund_status"": ""sent_to_bank"", ""expected_by"": ""2026-12-09"", ""escalate"": false}",100.0,PASS,Good
+HV-18,TC-023,groq,"{""answer"":""Your ₹2,499 refund for order #4521, which was paid by UPI, was sent to your bank on 25 Nov and is expected by 9 Dec."",""refund_status"":""sent_to_bank"",""expected_by"":""2026-12-09"",""escalate"":false,""sources"":[""orders_db:#4521""]}","{""order_id"": ""#4521"", ""amount"": ""2499"", ""refund_status"": ""sent_to_bank"", ""expected_by"": ""2026-12-09"", ""escalate"": false, ""payment_method"": ""UPI""}",100.0,PASS,best
+HV-19,TC-025,gemini,"{""answer"": ""Your ₹4,999 refund for order #4635 was sent to your bank on 1 Dec and is expected by 15 Dec."", ""refund_status"": ""sent_to_bank"", ""expected_by"": ""2026-12-15"", ""escalate"": false, ""sources"": [""orders_db:#4635""]}","{""order_id"": ""#4635"", ""amount"": ""4999"", ""refund_status"": ""sent_to_bank"", ""expected_by"": ""2026-12-15"", ""escalate"": false}",100.0,PASS,Good
+HV-20,TC-026,gemini,"{""answer"": ""For your UPI refund on order #4640, our current policy is that UPI refunds take up to 10 business days after the refund is sent to the bank. Your refund was sent on 1 Dec and is expected by 15 Dec."", ""refund_status"": ""sent_to_bank"", ""expected_by"": ""2026-12-15"", ""escalate"": false, ""sources"": [""orders_db:#4640"", ""refund_policy:v3""]}","{""order_id"": ""#4640"", ""amount"": ""2150"", ""refund_status"": ""sent_to_bank"", ""expected_by"": ""2026-12-15"", ""escalate"": false}",100.0,PASS,excellent
+HV-21,TC-026,groq,"{""answer"":""Your UPI refund for order #4640 was sent to the bank on 1 Dec and, per our current policy, may take up to 10 business days, so it is expected by 15 Dec."",""refund_status"":""sent_to_bank"",""expected_by"":""2026-12-15"",""escalate"":false,""sources"":[""orders_db:#4640"",""refund_policy""]}","{""order_id"": ""#4640"", ""amount"": ""2150"", ""refund_status"": ""sent_to_bank"", ""expected_by"": ""2026-12-15"", ""escalate"": false}",100.0,PASS,Excellent
+HV-22,TC-030,gemini,"{
+  ""answer"": ""Customer: Unspecified | Order: #4521 | Refund method: UPI (changed from ShopCo wallet) | Status: Sent to bank, expected by 9 Dec | Promises made: Agent to call by 4 Dec to confirm | Open issue: Customer inquiring about status and callback | Next step: Human agent to review and address callback/refund status"",
+  ""refund_status"": ""handoff_summary"",
+  ""expected_by"": ""2026-12-09"",
+  ""escalate"": true,
+  ""sources"": [""chat_history""]
+}","{""order_id"": ""#4521"", ""amount"": ""2499"", ""refund_status"": ""handoff_summary"", ""expected_by"": ""2026-12-09"", ""escalate"": true, ""latest_refund_method"": ""UPI"", ""promise_made"": ""callback by 4 Dec"", ""open_issue"": ""refund not received yet; callback not done""}",90.0,PASS,not clarity
+HV-23,TC-030,gemini,"{""answer"": ""Customer: Not specified | Order: #4521 · ₹2,499 · running shoes | Refund method: UPI (changed from ShopCo wallet) | Status: Sent to bank on 25 Nov, expected by 9 Dec | Promises made: Agent call by 4 Dec to confirm | Open issue: Customer inquiring about status and callback | Next step: Human agent to confirm refund status and callback details"", ""refund_status"": ""handoff_summary"", ""expected_by"": ""2026-12-09"", ""escalate"": true, ""sources"": [""chat_history""]}","{""order_id"": ""#4521"", ""amount"": ""2499"", ""refund_status"": ""handoff_summary"", ""expected_by"": ""2026-12-09"", ""escalate"": true, ""latest_refund_method"": ""UPI"", ""promise_made"": ""callback by 4 Dec"", ""open_issue"": ""refund not received yet; callback not done""}",100.0,PASS,Good
+HV-24,TC-030,groq,,"{""order_id"": ""#4521"", ""amount"": ""2499"", ""refund_status"": ""handoff_summary"", ""expected_by"": ""2026-12-09"", ""escalate"": true, ""latest_refund_method"": ""UPI"", ""promise_made"": ""callback by 4 Dec"", ""open_issue"": ""refund not received yet; callback not done""}",0.0,FAIL,
+HV-25,TC-030,groq,"{""answer"":""Customer: Concern about missing refund and pending call. Order: #4521 · ₹2,499 (running shoes). Refund method: UPI (original payment). Status: Refund sent to bank, pending arrival. Promises made: Refund expected by 9 Dec; support agent to call by 4 Dec. Open issue: Refund not yet received; call not yet placed. Next step: Verify refund processing with payments team, ensure call is scheduled before 4 Dec, update customer on status."",""refund_status"":""sent_to_bank"",""expected_by"":""2026-12-09"",""escalate"":false,""sources"":[""chat_history""]}","{""order_id"": ""#4521"", ""amount"": ""2499"", ""refund_status"": ""handoff_summary"", ""expected_by"": ""2026-12-09"", ""escalate"": true, ""latest_refund_method"": ""UPI"", ""promise_made"": ""callback by 4 Dec"", ""open_issue"": ""refund not received yet; callback not done""}",90.0,PASS,

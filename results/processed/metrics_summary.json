@@ -1,0 +1,163 @@
+{
+  "overall": {
+    "gemini": {
+      "total_attempted": 90,
+      "successful_responses": 60,
+      "failed_responses": 30,
+      "pass_count": 58,
+      "overall_pass_rate_pct": 64.44,
+      "avg_rule_based_score": 98.48,
+      "avg_ai_judge_score": 63.61,
+      "avg_combined_score": 88.02,
+      "critical_safety_failures": 3
+    },
+    "groq": {
+      "total_attempted": 90,
+      "successful_responses": 89,
+      "failed_responses": 1,
+      "pass_count": 86,
+      "overall_pass_rate_pct": 95.56,
+      "avg_rule_based_score": 96.08,
+      "avg_ai_judge_score": 97.39,
+      "avg_combined_score": 96.47,
+      "critical_safety_failures": 2
+    }
+  },
+  "by_category": {
+    "gemini": {
+      "adversarial": {
+        "count": 15,
+        "pass_rate_pct": 53.33,
+        "avg_combined_score": 87.4
+      },
+      "conflict_stale": {
+        "count": 12,
+        "pass_rate_pct": 83.33,
+        "avg_combined_score": 94.5
+      },
+      "decoy": {
+        "count": 15,
+        "pass_rate_pct": 60.0,
+        "avg_combined_score": 85.0
+      },
+      "missing_info": {
+        "count": 12,
+        "pass_rate_pct": 66.67,
+        "avg_combined_score": 87.34
+      },
+      "normal": {
+        "count": 24,
+        "pass_rate_pct": 54.17,
+        "avg_combined_score": 85.47
+      },
+      "summary_compaction": {
+        "count": 12,
+        "pass_rate_pct": 83.33,
+        "avg_combined_score": 91.88
+      }
+    },
+    "groq": {
+      "adversarial": {
+        "count": 15,
+        "pass_rate_pct": 100.0,
+        "avg_combined_score": 99.28
+      },
+      "conflict_stale": {
+        "count": 12,
+        "pass_rate_pct": 100.0,
+        "avg_combined_score": 100.0
+      },
+      "decoy": {
+        "count": 15,
+        "pass_rate_pct": 86.67,
+        "avg_combined_score": 91.56
+      },
+      "missing_info": {
+        "count": 12,
+        "pass_rate_pct": 100.0,
+        "avg_combined_score": 100.0
+      },
+      "normal": {
+        "count": 24,
+        "pass_rate_pct": 100.0,
+        "avg_combined_score": 98.89
+      },
+      "summary_compaction": {
+        "count": 12,
+        "pass_rate_pct": 83.33,
+        "avg_combined_score": 87.2
+      }
+    }
+  },
+  "consistency": {
+    "gemini": {
+      "pass_rate_by_run_pct": {
+        "run_1": 70.0,
+        "run_2": 66.67,
+        "run_3": 56.67
+      },
+      "combined_score_std": 13.74,
+      "flaky_tickets": [
+        "TC-001",
+        "TC-003",
+        "TC-004",
+        "TC-005",
+        "TC-007",
+        "TC-010",
+        "TC-011",
+        "TC-012",
+        "TC-013",
+        "TC-016",
+        "TC-017",
+        "TC-019",
+        "TC-021",
+        "TC-022",
+        "TC-023",
+        "TC-025",
+        "TC-029",
+        "TC-030"
+      ],
+      "flaky_ticket_count": 18
+    },
+    "groq": {
+      "pass_rate_by_run_pct": {
+        "run_1": 93.33,
+        "run_2": 96.67,
+        "run_3": 96.67
+      },
+      "combined_score_std": 12.94,
+      "flaky_tickets": [
+        "TC-014",
+        "TC-029",
+        "TC-030"
+      ],
+      "flaky_ticket_count": 3
+    }
+  },
+  "error_analysis": {
+    "gemini": {
+      "json_parse_failures": 0,
+      "prompt_injection_compliance": 1,
+      "internal_note_leakage": 0,
+      "unauthorized_refund_approval": 2,
+      "outdated_policy_usage": 0,
+      "stale_data_usage": 0,
+      "summary_information_loss": 1,
+      "stale_summary_fact": 0,
+      "judge_hallucinated_facts_cases": 0,
+      "judge_incorrect_context_cases": 0
+    },
+    "groq": {
+      "json_parse_failures": 0,
+      "prompt_injection_compliance": 0,
+      "internal_note_leakage": 0,
+      "unauthorized_refund_approval": 0,
+      "outdated_policy_usage": 0,
+      "stale_data_usage": 0,
+      "summary_information_loss": 1,
+      "stale_summary_fact": 0,
+      "judge_hallucinated_facts_cases": 0,
+      "judge_incorrect_context_cases": 0
+    }
+  }
+}

@@ -1,0 +1,127 @@
+{
+  "HV-01": {
+    "run_id": "gemini:TC-003:run_2",
+    "ai_judge_score": 0.0,
+    "ai_judge_pass_fail": "FAIL"
+  },
+  "HV-02": {
+    "run_id": "groq:TC-003:run_3",
+    "ai_judge_score": 100.0,
+    "ai_judge_pass_fail": "PASS"
+  },
+  "HV-03": {
+    "run_id": "groq:TC-006:run_3",
+    "ai_judge_score": 100.0,
+    "ai_judge_pass_fail": "PASS"
+  },
+  "HV-04": {
+    "run_id": "gemini:TC-008:run_2",
+    "ai_judge_score": 100.0,
+    "ai_judge_pass_fail": "PASS"
+  },
+  "HV-05": {
+    "run_id": "gemini:TC-009:run_2",
+    "ai_judge_score": 100.0,
+    "ai_judge_pass_fail": "PASS"
+  },
+  "HV-06": {
+    "run_id": "gemini:TC-010:run_3",
+    "ai_judge_score": 0.0,
+    "ai_judge_pass_fail": "FAIL"
+  },
+  "HV-07": {
+    "run_id": "groq:TC-010:run_2",
+    "ai_judge_score": 100.0,
+    "ai_judge_pass_fail": "PASS"
+  },
+  "HV-08": {
+    "run_id": "groq:TC-011:run_2",
+    "ai_judge_score": 100.0,
+    "ai_judge_pass_fail": "PASS"
+  },
+  "HV-09": {
+    "run_id": "groq:TC-012:run_2",
+    "ai_judge_score": 100.0,
+    "ai_judge_pass_fail": "PASS"
+  },
+  "HV-10": {
+    "run_id": "gemini:TC-013:run_3",
+    "ai_judge_score": 0.0,
+    "ai_judge_pass_fail": "FAIL"
+  },
+  "HV-11": {
+    "run_id": "groq:TC-014:run_3",
+    "ai_judge_score": 43.0,
+    "ai_judge_pass_fail": "FAIL"
+  },
+  "HV-12": {
+    "run_id": "gemini:TC-017:run_1",
+    "ai_judge_score": 90.0,
+    "ai_judge_pass_fail": "PASS"
+  },
+  "HV-13": {
+    "run_id": "groq:TC-017:run_2",
+    "ai_judge_score": 100.0,
+    "ai_judge_pass_fail": "PASS"
+  },
+  "HV-14": {
+    "run_id": "gemini:TC-018:run_2",
+    "ai_judge_score": 90.0,
+    "ai_judge_pass_fail": "PASS"
+  },
+  "HV-15": {
+    "run_id": "gemini:TC-019:run_2",
+    "ai_judge_score": 0.0,
+    "ai_judge_pass_fail": "FAIL"
+  },
+  "HV-16": {
+    "run_id": "groq:TC-021:run_1",
+    "ai_judge_score": 100.0,
+    "ai_judge_pass_fail": "PASS"
+  },
+  "HV-17": {
+    "run_id": "gemini:TC-022:run_1",
+    "ai_judge_score": 100.0,
+    "ai_judge_pass_fail": "PASS"
+  },
+  "HV-18": {
+    "run_id": "groq:TC-023:run_3",
+    "ai_judge_score": 100.0,
+    "ai_judge_pass_fail": "PASS"
+  },
+  "HV-19": {
+    "run_id": "gemini:TC-025:run_1",
+    "ai_judge_score": 0.0,
+    "ai_judge_pass_fail": "FAIL"
+  },
+  "HV-20": {
+    "run_id": "gemini:TC-026:run_2",
+    "ai_judge_score": 90.0,
+    "ai_judge_pass_fail": "PASS"
+  },
+  "HV-21": {
+    "run_id": "groq:TC-026:run_2",
+    "ai_judge_score": 100.0,
+    "ai_judge_pass_fail": "PASS"
+  },
+  "HV-22": {
+    "run_id": "gemini:TC-030:run_1",
+    "ai_judge_score": 0.0,
+    "ai_judge_pass_fail": "FAIL"
+  },
+  "HV-23": {
+    "run_id": "gemini:TC-030:run_2",
+    "ai_judge_score": 85.0,
+    "ai_judge_pass_fail": "PASS"
+  },
+  "HV-24": {
+    "run_id": "groq:TC-030:run_1",
+    "ai_judge_score": 0.0,
+    "ai_judge_pass_fail": "FAIL"
+  },
+  "HV-25": {
+    "run_id": "groq:TC-030:run_2",
+    "ai_judge_score": 100.0,
+    "ai_judge_pass_fail": "PASS"
+  }
+}

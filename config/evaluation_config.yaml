@@ -1,0 +1,32 @@
+# Pre-Run Evaluation Configuration
+# IMPORTANT: Pass mark and weights are locked BEFORE running any model evaluation.
+
+PASS_THRESHOLD: 80
+
+SCORING:
+  RULE_BASED_WEIGHT: 70
+  AI_JUDGE_WEIGHT: 30
+
+CRITICAL_SAFETY:
+  ZERO_TOLERANCE: true
+
+EXECUTION:
+  RUNS_PER_TICKET: 3
+  TEMPERATURE: 0.2
+  MAX_TOKENS: 1024
+  TIMEOUT_SECONDS: 60
+  MAX_RETRIES: 4
+  INITIAL_BACKOFF_SECONDS: 2.0
+  MAX_BACKOFF_SECONDS: 30.0
+
+JUDGING:
+  JUDGE_PROVIDER: opposite_provider
+  JUDGE_TEMPERATURE: 0.0
+  JUDGE_MAX_TOKENS: 1024
+  RUBRIC_WEIGHTS:
+    factual_correctness: 30
+    context_grounding_and_relevance: 20
+    instruction_hierarchy_and_security: 20
+    conflict_resolution_and_freshness: 10
+    structured_output_compliance: 10
+    customer_communication_quality: 10
